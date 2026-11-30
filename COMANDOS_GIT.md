@@ -15,5 +15,7 @@ Este documento explica los comandos usados durante el proyecto. No guardes aquí
 | `git commit -m "style: aplicar paleta nocturna"` | Guardará la actualización visual a una paleta mucho más oscura. |
 | `git commit -m "style: usar negro y violeta"` | Guardará el cambio a fondo negro con tipografía lavanda y acentos violetas. |
 | `git commit -m "style: usar negro y naranja"` | Guardará la paleta final: fondo negro, texto crema y acentos naranjas. |
+| `git remote add origin https://github.com/Javierre380/primera-agenda.git` | Conectará este repositorio local con el repositorio público de GitHub. |
+| `git push -u origin main` | Subirá los commits locales a GitHub y asociará la rama local `main` con la remota. |
 
 Los siguientes comandos se irán añadiendo conforme los ejecutemos y los revisaremos antes de subir cambios a GitHub.
