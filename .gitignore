@@ -1,0 +1,11 @@
+# Datos personales guardados por cada navegador o copias locales.
+personal-data/
+*.local
+.env
+.env.*
+!.env.example
+
+# Archivos generados y dependencias.
+node_modules/
+dist/
+.impeccable-cache/
