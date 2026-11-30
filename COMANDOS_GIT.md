@@ -13,5 +13,6 @@ Este documento explica los comandos usados durante el proyecto. No guardes aquí
 | `git add .` | Preparará los archivos de la primera interfaz para el segundo commit. |
 | `git commit -m "feat: crear portada y agenda local"` | Guardará la portada pública y la agenda privada en el historial. |
 | `git commit -m "style: aplicar paleta nocturna"` | Guardará la actualización visual a una paleta mucho más oscura. |
+| `git commit -m "style: usar negro y violeta"` | Guardará el cambio a fondo negro con tipografía lavanda y acentos violetas. |
 
 Los siguientes comandos se irán añadiendo conforme los ejecutemos y los revisaremos antes de subir cambios a GitHub.
