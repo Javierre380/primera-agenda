@@ -14,5 +14,6 @@ Este documento explica los comandos usados durante el proyecto. No guardes aquí
 | `git commit -m "feat: crear portada y agenda local"` | Guardará la portada pública y la agenda privada en el historial. |
 | `git commit -m "style: aplicar paleta nocturna"` | Guardará la actualización visual a una paleta mucho más oscura. |
 | `git commit -m "style: usar negro y violeta"` | Guardará el cambio a fondo negro con tipografía lavanda y acentos violetas. |
+| `git commit -m "style: usar negro y naranja"` | Guardará la paleta final: fondo negro, texto crema y acentos naranjas. |
 
 Los siguientes comandos se irán añadiendo conforme los ejecutemos y los revisaremos antes de subir cambios a GitHub.
