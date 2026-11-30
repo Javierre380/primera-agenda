@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Agenda local y privada de Primera-Agenda." />
+    <title>Mi agenda · Primera-Agenda</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="agenda-page">
+    <header class="site-header wrapper">
+      <a class="wordmark" href="index.html">Primera<span>—</span>Agenda</a>
+      <nav aria-label="Navegación principal">
+        <a class="nav-link" href="index.html">Noticias</a>
+        <a class="nav-link is-active" href="agenda.html">Mi agenda</a>
+      </nav>
+    </header>
+
+    <main class="wrapper agenda-layout">
+      <section class="agenda-intro" aria-labelledby="agenda-title">
+        <p class="privacy-note">Privado en este navegador</p>
+        <h1 id="agenda-title">Tu ritmo de estudio.</h1>
+        <p>Las tareas, el progreso y las copias se guardan solo aquí. No se publican ni se envían a ningún servicio.</p>
+        <div class="backup-actions">
+          <button class="button button-secondary" id="export-data" type="button">Descargar copia</button>
+          <label class="button button-secondary" for="import-data">Restaurar copia<input id="import-data" type="file" accept="application/json" hidden /></label>
+        </div>
+        <p class="feedback" id="backup-feedback" aria-live="polite"></p>
+      </section>
+
+      <section class="agenda-section task-section" aria-labelledby="tasks-title">
+        <div class="section-heading">
+          <h2 id="tasks-title">Próximas entregas</h2>
+          <p id="task-summary">Aún no tienes nada apuntado.</p>
+        </div>
+        <div id="task-list" class="task-list"></div>
+        <form id="task-form" class="entry-form">
+          <h3>Añadir una entrega</h3>
+          <label>Título<input name="title" required maxlength="90" placeholder="Ej. Entrega de programación" /></label>
+          <div class="form-row">
+            <label>Tipo<select name="kind"><option value="Tarea">Tarea</option><option value="Examen">Examen</option></select></label>
+            <label>Fecha y hora<input name="deadline" required type="datetime-local" /></label>
+          </div>
+          <button class="button" type="submit">Guardar entrega</button>
+        </form>
+      </section>
+
+      <section class="agenda-section workout-section" aria-labelledby="workout-title">
+        <div class="section-heading">
+          <h2 id="workout-title">Rutina en casa</h2>
+          <p>Configura tus ejercicios y marca cada sesión completada.</p>
+        </div>
+        <div id="exercise-list" class="exercise-list"></div>
+        <form id="exercise-form" class="entry-form">
+          <h3>Añadir ejercicio</h3>
+          <label>Ejercicio<input name="name" required maxlength="60" placeholder="Ej. Flexiones" /></label>
+          <label>Cómo hacerlo<input name="description" required maxlength="220" placeholder="Descripción breve y clara" /></label>
+          <div class="form-row three-columns">
+            <label>Series<input name="sets" required type="number" min="1" max="20" value="3" /></label>
+            <label>Repeticiones<input name="reps" required maxlength="20" placeholder="8–12" /></label>
+            <label>Descanso<input name="rest" required maxlength="20" placeholder="60 s" /></label>
+          </div>
+          <button class="button" type="submit">Guardar ejercicio</button>
+        </form>
+      </section>
+    </main>
+    <script src="agenda.js"></script>
+  </body>
+</html>

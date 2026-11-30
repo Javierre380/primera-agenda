@@ -1,0 +1,12 @@
+{
+  "updatedAt": "Pendiente de conectar una API de noticias.",
+  "articles": [
+    {
+      "title": "Primera-Agenda está lista para recibir noticias reales",
+      "description": "Esta noticia de ejemplo será reemplazada automáticamente cuando configuremos la API y GitHub Actions.",
+      "source": "Primera-Agenda",
+      "url": "#",
+      "publishedAt": ""
+    }
+  ]
+}

@@ -7,5 +7,10 @@ Este documento explica los comandos usados durante el proyecto. No guardes aquí
 | `git init -b main` | Creó el repositorio local y estableció `main` como rama principal. |
 | `git add .` | Preparó los archivos iniciales para guardarlos en un commit. |
 | `git commit -m "chore: inicializar Primera-Agenda"` | Guardará el punto de partida documentado del proyecto. |
+| `node --check app.js` | Comprobó la sintaxis del script de noticias. |
+| `node --check agenda.js` | Comprobó la sintaxis del script de agenda privada. |
+| `python -m http.server 4173 --bind 127.0.0.1` | Inició una vista previa local temporal para revisar la web en el navegador. |
+| `git add .` | Preparará los archivos de la primera interfaz para el segundo commit. |
+| `git commit -m "feat: crear portada y agenda local"` | Guardará la portada pública y la agenda privada en el historial. |
 
 Los siguientes comandos se irán añadiendo conforme los ejecutemos y los revisaremos antes de subir cambios a GitHub.

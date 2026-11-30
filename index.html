@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Noticias internacionales actualizadas para Primera-Agenda." />
+    <title>Primera-Agenda · Noticias</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="news-page">
+    <header class="site-header wrapper">
+      <a class="wordmark" href="index.html" aria-label="Primera-Agenda, inicio">Primera<span>—</span>Agenda</a>
+      <nav aria-label="Navegación principal">
+        <a class="nav-link is-active" href="index.html">Noticias</a>
+        <a class="nav-link" href="agenda.html">Mi agenda</a>
+      </nav>
+    </header>
+
+    <main class="wrapper news-layout">
+      <section class="news-intro" aria-labelledby="news-title">
+        <p class="date-line" id="today"></p>
+        <h1 id="news-title">El mundo, en un vistazo.</h1>
+        <p>Una selección breve de actualidad internacional. El contenido se actualizará desde GitHub Actions cuando conectemos la fuente de noticias.</p>
+      </section>
+
+      <section class="news-feed" aria-live="polite" aria-labelledby="feed-title">
+        <div class="section-heading">
+          <h2 id="feed-title">Últimas noticias</h2>
+          <p id="last-updated">Cargando noticias…</p>
+        </div>
+        <div id="featured-news" class="featured-news"></div>
+        <ol id="news-list" class="news-list"></ol>
+        <p id="news-error" class="feedback" hidden></p>
+      </section>
+    </main>
+
+    <footer class="wrapper site-footer">
+      <p>Primera-Agenda · Las noticias enlazan siempre a su fuente original.</p>
+      <a href="agenda.html">Abrir mi agenda privada</a>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
