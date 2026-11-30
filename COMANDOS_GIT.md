@@ -12,5 +12,6 @@ Este documento explica los comandos usados durante el proyecto. No guardes aquí
 | `python -m http.server 4173 --bind 127.0.0.1` | Inició una vista previa local temporal para revisar la web en el navegador. |
 | `git add .` | Preparará los archivos de la primera interfaz para el segundo commit. |
 | `git commit -m "feat: crear portada y agenda local"` | Guardará la portada pública y la agenda privada en el historial. |
+| `git commit -m "style: aplicar paleta nocturna"` | Guardará la actualización visual a una paleta mucho más oscura. |
 
 Los siguientes comandos se irán añadiendo conforme los ejecutemos y los revisaremos antes de subir cambios a GitHub.
