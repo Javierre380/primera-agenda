@@ -18,5 +18,6 @@ Este documento explica los comandos usados durante el proyecto. No guardes aquí
 | `git remote add origin https://github.com/Javierre380/primera-agenda.git` | Conectará este repositorio local con el repositorio público de GitHub. |
 | `git push -u origin main` | Subirá los commits locales a GitHub y asociará la rama local `main` con la remota. |
 | `git push` | Subirá los cambios posteriores al repositorio remoto ya conectado. |
+| `git commit -m "fix: publicar noticias con GitHub Pages"` | Guardará la mejora para que cada actualización de noticias se despliegue automáticamente. |
 
 Los siguientes comandos se irán añadiendo conforme los ejecutemos y los revisaremos antes de subir cambios a GitHub.

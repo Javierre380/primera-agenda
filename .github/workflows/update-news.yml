@@ -7,10 +7,14 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   update-news:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
     steps:
       - name: Descargar el código
         uses: actions/checkout@v4
@@ -36,3 +40,15 @@ jobs:
           git add data/news.json
           git commit -m "chore: actualizar noticias"
           git push
+
+      - name: Preparar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Empaquetar la página actualizada
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Publicar las noticias nuevas
+        id: deployment
+        uses: actions/deploy-pages@v4
