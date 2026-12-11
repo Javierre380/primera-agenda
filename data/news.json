@@ -1,75 +1,75 @@
 {
-  "updatedAt": "11 dic 2026, 19:59",
+  "updatedAt": "11 dic 2026, 21:26",
   "articles": [
     {
-      "title": "CVE-2026-105519 es el fallo de IIS que ha obligado a Microsoft a parchear dos días después del Patch Tuesday",
-      "description": "La actualización llega para Windows 10, Windows 11 y Windows Server 2022 y 2025, obliga a reiniciar y Microsoft recomienda empezar por los servidores expuestos a Internet",
+      "title": "Lotería Nacional",
+      "description": "Consulta la combinación ganadora del sorteo de la Bonoloto del jueves 10 de diciembre de 2026, así como de la Primitiva y la Lotería Nacional.",
+      "source": "RTVE.es",
+      "url": "https://www.rtve.es/rtve/20261211/sorteo-bonoloto-primitiva-loteria-nacional-del-jueves-10-diciembre/17352845.shtml",
+      "publishedAt": "2026-12-11T08:21:04Z"
+    },
+    {
+      "title": "Llega hoy a Netflix la nueva película de Mario Casas y Blanca Suárez: un thriller sobre un asesinato imposible con Eduard Fernández y Alexandra Jiménez",
+      "description": "Los actores vuelven a trabajar juntos en 'En nombre de otro', el nuevo filme de Oriol Paulo",
+      "source": "ABC",
+      "url": "https://www.abc.es/play/cine/noticias/llega-hoy-netflix-nueva-pelicula-mario-casas-20261211070000-nt.html",
+      "publishedAt": "2026-12-11T08:20:50Z"
+    },
+    {
+      "title": "Las dudas con la IA y las subidas de tipos castigan otra vez a las bolsas",
+      "description": "Los mercados asiáticos son los más afectados en otra jornada marcada por el rojo",
+      "source": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/economia/20261211/11705761/riesgos-ia-subidas-tipos-castigan-bolsas.html",
+      "publishedAt": "2026-12-11T08:19:03Z"
+    },
+    {
+      "title": "Unreal Engine 5.9 ya está disponible: proyectos en el navegador, agentes de IA en el editor y Gaussian Splats",
+      "description": "Una de las novedades de Unreal Engine 5.9 es que los proyectos ya pueden ejecutarse en el navegador, sin instalar nada. Epic Games acaba de publicar todos los detalles de la nueva versión, que ahora convierte la web en una...",
       "source": "Geeknetic",
-      "url": "https://pronetic.geeknetic.es/Noticia/41189/CVE-2026-105519-es-el-fallo-de-IIS-que-ha-obligado-a-Microsoft-a-parchear-dos-dias-despues-del-Patch-Tuesday.html",
-      "publishedAt": "2026-12-11T06:59:06Z"
+      "url": "https://www.geeknetic.es/Noticia/41192/Unreal-Engine-59-ya-esta-disponible-proyectos-en-el-navegador-agentes-de-IA-en-el-editor-y-Gaussian-Splats.html",
+      "publishedAt": "2026-12-11T08:17:37Z"
     },
     {
-      "title": "Declaran libre de pisos de tierra Panzós, Alta Verapaz, Guatemala",
-      "description": "Ciudad de Guatemala, 11 dic (Prensa Latina) El presidente de Guatemala, Bernardo Arévalo, declarará hoy libre de pisos de tierra al municipio de Panzós, departamento de Alta Verapaz, el número 30 dentro de la estrategia Mano a Mano.",
-      "source": "Prensa Latina",
-      "url": "https://www.prensa-latina.cu/2026/12/11/declaran-libre-de-pisos-de-tierra-panzos-alta-verapaz-guatemala/",
-      "publishedAt": "2026-12-11T06:54:00Z"
+      "title": "Olivera: “El sentimiento de ‘Soledad’, con mayúsculas, es quizá el principal factor de riesgo para todas las patologías mentales de los mayores”",
+      "description": "“El sentimiento de ‘Soledad’, con mayúsculas, es quizá el principal factor de riesgo para todas las patologías mentales de los mayores”",
+      "source": "EntreMayores",
+      "url": "https://entremayores.es/nacional/olivera-el-sentimiento-de-soledad-con-mayusculas-es-quiza-el-principal-factor-de-riesgo-para-todas-las-patologias-mentales-de-los-mayores/",
+      "publishedAt": "2026-12-11T08:14:34Z"
     },
     {
-      "title": "La memoria de El Camagüeyano encuentra otro soporte",
-      "description": "Dos años completos del periódico El Camagüeyano, correspondientes a 1952 y 1953, ya fueron digitalizados en la Biblioteca Provincial Julio Antonio Mella de Camagüey, como parte de un proyecto que busca preservar el patrimonio documental de la institución y facilitar, bajo las regulaciones correspondientes, su futura consulta por medios digitales.",
-      "source": "Adelante - Inicio",
-      "url": "https://www.adelante.cu/index.php/es/cultura/33400-la-memoria-de-el-camagueeyano-encuentra-otro-soporte",
-      "publishedAt": "2026-12-11T06:48:10Z"
+      "title": "Argentina deporta al diputado Enrique Santiago cuando viajaba a una cumbre de líderes progresistas latinoamericanos: “Me han dicho que no reúno los requisitos”",
+      "description": "El secretario general del Partido Comunista de España y secretario de Estado para la Agenda 2030 denuncia haber sido detenido en el control migratorio y no haber recibido “ninguna explicación” por el veto a su ingreso",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/12/11/argentina-deporta-al-diputado-enrique-santiago-cuando-viajaba-a-una-cumbre-de-lideres-progresistas-latinoamericanos-me-han-dicho-que-no-reuno-los-requisitos/",
+      "publishedAt": "2026-12-11T08:14:00Z"
     },
     {
-      "title": "La Junta Electoral Central analiza los recursos de Vox contra el recuento del voto de los españoles en el exterior",
-      "description": "La Junta Electoral Central (JEC) tiene previsto analizar este viernes los recursos derivados de las...",
-      "source": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-junta-electoral-central-analiza-recursos-vox-contra-recuento-voto-espanoles-exterior-20261211074549.html",
-      "publishedAt": "2026-12-11T06:45:49Z"
+      "title": "El IBEX 35 pierde los 19.000 puntos tras un nuevo batacazo de Wall Street",
+      "description": "El IBEX 35 abrió la sesión este viernes con una caída del 1,6% y retrocedió hasta los 18.927 puntos, arrastrado por el desplome del 3% que sufrieron los principales indicadores de Wall Street, un batacazo en toda regla ante las dudas sobre la financiación de la inteligencia artificial y el temor a…",
+      "source": "TradingView",
+      "url": "https://es.tradingview.com/news/finanzas:76a16df0d09cd:0/",
+      "publishedAt": "2026-12-11T08:13:12Z"
     },
     {
-      "title": "Ucrania ataca un puerto en la región de Leningrado y una planta química en Veliki Nóvgorod",
-      "description": "Moscú, 11 dic (EFE).- Ucrania atacó durante la pasada noche el puerto de Ust-Lugá en la región de Leningrado y una planta química en Veliko Nóvgorod, a casi 600 kilómetros al noroeste de Moscú, según informaron este viernes las autoridades locales y medios independientes rusos y ucranianos.",
-      "source": "SWI swissinfo.ch",
-      "url": "https://www.swissinfo.ch/spa/ucrania-ataca-un-puerto-en-la-regi%C3%B3n-de-leningrado-y-una-planta-qu%C3%ADmica-en-veliki-n%C3%B3vgorod/92525022",
-      "publishedAt": "2026-12-11T06:38:07Z"
+      "title": "El Museo del Teatro Romano acoge ‘El peso de la mirada’, una exposición de Eduardo Chillida Belzunce repartida entre Cartagena y Mula",
+      "description": "La muestra propone un recorrido por la dimensión más íntima y humana del artista a través de pinturas, retratos y esculturas, e incorpora una pieza monumental de bronce instalada junto al Museo del Teatro Romano y el Palacio Consistorial",
+      "source": "Ayuntamiento de Cartagena",
+      "url": "https://www.cartagena.es/detalle_noticias.asp?id=90998",
+      "publishedAt": "2026-12-11T08:12:38Z"
     },
     {
-      "title": "ASÍ VA LA LVBP. Resultados del jueves, posiciones, transmisiones de TV y pitchers para este viernes",
-      "description": "Así va la LVBP, torneo 2025-2026: resultados del jueves 11 de diciembre, posiciones, horarios, transmisiones de TV y lanzadores del viernes",
-      "source": "El Emergente",
-      "url": "https://elemergente.com/2026/12/asi-va-la-lvbp-resultados-del-jueves-posiciones-transmisiones-de-tv-y-pitchers-para-este-viernes-11-de-diciembre-2026.html",
-      "publishedAt": "2026-12-11T06:26:37Z"
+      "title": "El Ibex 35 cae un 1,6% en la apertura y pierde los 19.000 puntos, con el petróleo bajando más de un 4%",
+      "description": "El Ibex 35 abrió la sesión de este viernes con una caída del 1,58%, hasta situarse en los 18.242,7 puntos, lastrado por los malos",
+      "source": "Forbes España",
+      "url": "https://forbes.es/ultima-hora/1085949/el-ibex-35-cae-un-16-en-la-apertura-y-pierde-los-19-000-puntos-con-el-petroleo-bajando-mas-de-un-4/",
+      "publishedAt": "2026-12-11T08:12:20Z"
     },
     {
-      "title": "¿Se aleja de los Leones del Caracas? Harold Castro renueva su contrato con los Kia Tigers de Corea",
-      "description": "Harold Castro vuelve a firmar contrato con los Kia Tigers de Corea del Sur y se aleja cada vez más a los Leones del Caracas",
-      "source": "El Emergente",
-      "url": "https://elemergente.com/2026/12/se-aleja-de-los-leones-del-caracas-harold-castro-renueva-su-contrato-con-los-kia-tigers-de-corea.html",
-      "publishedAt": "2026-12-11T06:25:00Z"
-    },
-    {
-      "title": "EEUU pone fin a los permisos humanitarios de reunificación familiar para ciudadanos de siete países latinoamericanos",
-      "description": "El Departamento de Seguridad Nacional de Estados Unidos (DHS, por sus siglas en inglés) ha anunciado la...",
-      "source": "Europa Press",
-      "url": "https://www.europapress.es/internacional/noticia-eeuu-pone-fin-permisos-humanitarios-reunificacion-familiar-ciudadanos-siete-paises-latinoamericanos-20261211072323.html",
-      "publishedAt": "2026-12-11T06:23:23Z"
-    },
-    {
-      "title": "Chivas revela estado de salud de Hugo Camberos y el diagnóstico tras el impacto que lo dejó noqueado en la Final ante Cruz Azul",
-      "description": "Hugo Camberos está fuera de peligro, pero estará hospitalizado para su observación tras el impacto que lo dejó en el césped del Estadio Azteca.",
-      "source": "TV Azteca",
-      "url": "https://www.tvazteca.com/aztecadeportes/liga-mx/chivas-revela-estado-de-salud-de-hugo-camberos-y-el-diagnostico-tras-el-impacto-que-lo-dejo-noqueado-en-la-final-ante-cruz-azul/",
-      "publishedAt": "2026-12-11T06:23:12Z"
-    },
-    {
-      "title": "Cruz Azul 2, Chivas 1: Willer Ditta jugó la final de la Liga de México en medio de muestras de aliento, solidaridad y apoyo por la muerte de su padre",
-      "description": "El defensa central, surgido en las canteras de Junior, tuvo la valentía de disputar el partido de ida de la serie por el título, a pesar de la tragedia familiar que vivió horas antes.",
-      "source": "ELHERALDO.CO",
-      "url": "https://www.elheraldo.co/deportes/2026/12/11/cruz-azul-2-chivas-1-willer-ditta-jugo-la-final-de-la-liga-de-mexico-en-medio-de-muestras-de-aliento-solidaridad-y-apoyo-por-la-muerte-de-su-padre/",
-      "publishedAt": "2026-12-11T06:20:47Z"
+      "title": "Forza Horizon 6: Racers Paradise llega el 21 de enero",
+      "description": "Descubre Okinawa, un paraíso tropical para los pilotos, en una emocionante celebración de luz y velocidad.",
+      "source": "Forza.net",
+      "url": "https://forza.net/es-MX/news/forza-horizon-6-racers-paradise",
+      "publishedAt": "2026-12-11T08:07:19Z"
     }
   ]
 }
