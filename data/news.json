@@ -1,6 +1,62 @@
 {
-  "updatedAt": "20 dic 2026, 19:36",
+  "updatedAt": "20 dic 2026, 20:31",
   "articles": [
+    {
+      "title": "Ucrania vuelve a atacar el puente de Crimea con 200 drones y misiles",
+      "description": "El puente que une el territorio ruso con esta península del mar Negro fue atacado por Kiev en tres ocasiones en noviembre y otra vez más este diciembre",
+      "source": "ABC",
+      "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
+      "publishedAt": "2026-12-20T07:26:10Z"
+    },
+    {
+      "title": "CJNG siembra minas en los campos de Michoacán; deja víctimas de guerra",
+      "description": "Jornaleros de los limonares en el Valle de Apatzingán han resultado heridos por los explosivos sembrados por el Cártel Jalisco Nueva Generación",
+      "source": "El Universal",
+      "url": "https://www.eluniversal.com.mx/estados/cjng-siembra-minas-en-los-campos-de-michoacan-deja-victimas-de-guerra/",
+      "publishedAt": "2026-12-20T07:18:00Z"
+    },
+    {
+      "title": "David Lisnard, el 'Milei francés' que quiere \"un cambio radical\" y se erige como el gran rival de Le Pen para las presidenciales",
+      "description": "El alcalde de Cannes, independiente, se define como ultraliberal, quiere menos peso de Bruselas y conoce muy bien el respirar de las regiones y las ciudades. Algunos sondeos ya le dan opciones de ganar en 2027.",
+      "source": "20 Minutos",
+      "url": "https://www.20minutos.es/internacional/david-lisnard-milei-frances-que-quiere-un-cambio-radical-se-erige-como-gran-rival-le-pen-para-las-presidenciales_7073145_0.html",
+      "publishedAt": "2026-12-20T07:13:41Z"
+    },
+    {
+      "title": "'La bola negra' reina en unos Premios Forqué que coronan a Bardem y Victoria Luengo por 'El ser querido'",
+      "description": "'El castillo' se ha alzado como la mejor serie de ficción, que también ha conseguido un galardón para su protanista Raúl Arévalo. Carmen Machi ha conseguido el premio a mejor intérprete femenina en serie por 'Celeste'",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/cultura/bola-negra-reina-premios-forque-coronan-bardem-victoria-luengo-querido_1_13749095.html",
+      "publishedAt": "2026-12-20T07:11:39Z"
+    },
+    {
+      "title": "Lo que no se vio del Barça-Real Sociedad: de la 'finta' de Flick con Xavi Espart al esparadrapo de Raphinha",
+      "description": "Nueva exhibición del cuadro azulgrana en una noche repleta de contratiempos",
+      "source": "SPORT",
+      "url": "https://www.sport.es/es/noticias/barca/vio-barca-real-sociedad-finta-137678738",
+      "publishedAt": "2026-12-20T07:01:10Z"
+    },
+    {
+      "title": "El nexo entre los militares venezolanos requeridos por la CPI por crímenes de lesa humanidad y el asesinato de Ronald Ojeda en Chile",
+      "description": "El abogado de la familia del malogrado disidente venezolano aseguró que Iván Rafael Hernández Dala y Alexander Enrique Granko Arteaga, eran mucho más que “simples sicarios” en el aparato represor de Nicolás Maduro",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/america/america-latina/2026/12/20/el-nexo-entre-los-militares-venezolanos-requeridos-por-la-cpi-por-crimenes-de-lesa-humanidad-y-el-asesinato-de-ronald-ojeda-en-chile/",
+      "publishedAt": "2026-12-20T07:00:00Z"
+    },
+    {
+      "title": "Iván Samaniego, arquitecto: “Hace diez años, con el Gordo de Navidad en una gran ciudad se compraba un piso de 3 dormitorios, exterior y con ascensor; hoy, un dormitorio y vistas a un patio interior”",
+      "description": "El premio más deseado de la Navidad ya no garantiza la casa con la que muchos sueñan; el arquitecto analiza qué viviendas están hoy al alcance y cómo ha cambiado el panorama en diez años",
+      "source": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/magazine/casa/20261220/11711742/ivan-samaniego-arquitecto-diez-anos-gordo-navidad-gran-ciudad-compraba-piso-3-dormitorios-exterior-ascensor-hoy-dormitorio-vistas-patio-interior-gvm.html",
+      "publishedAt": "2026-12-20T07:00:00Z"
+    },
+    {
+      "title": "El actual jefe de la SIDE, Cristian Auguadra, gestionó bienes de la familia de Lázaro Báez",
+      "description": "Asesoró al hijo menor y a la exesposa del presunto testaferro de los Kirchner tras el divorcio y el reparto de los bienes gananciales, incluso cuando ya era el “Señor 5″ de la inteligencia argentina - LA NACION",
+      "source": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/el-actual-jefe-de-la-side-cristian-auguadra-gestiono-bienes-de-la-familia-de-lazaro-baez-nid20122026/",
+      "publishedAt": "2026-12-20T06:49:00Z"
+    },
     {
       "title": "Al menos tres muertos y 20 heridos tras varios ataques aéreos rusos contra la ciudad ucraniana de Zaporiyia",
       "description": "Al menos tres personas han muerto y otras 20 han resultado heridas este domingo en varios ataques aéreos...",
@@ -14,62 +70,6 @@
       "source": "CNN en Español",
       "url": "https://cnnespanol.cnn.com/2026/12/20/eeuu/ataque-caribe-embarcacion-presuntos-narcos-trax",
       "publishedAt": "2026-12-20T06:05:00Z"
-    },
-    {
-      "title": "António Guterres deja la ONU tras 10 años: un balance ambiental agridulce",
-      "description": "Durante el mandato del jefe saliente de la ONU terminó la gasolina con plomo, hubo un auge de las renovables y se frenó el fin de los plásticos.",
-      "source": "Euronews",
-      "url": "https://es.euronews.com/2026/12/20/antonio-guterres-deja-la-onu-tras-10-anos-balance-ambiental-agridulce",
-      "publishedAt": "2026-12-20T06:02:27Z"
-    },
-    {
-      "title": "Los alcaldes se rebelan contra las ascuas del sanchismo",
-      "description": "La gestora socialista se enfrenta a una división sobre las fechas del congreso en la que adquiere mayor relevancia la figura de Francina Armengol",
-      "source": "Diario de Sevilla",
-      "url": "https://www.diariodesevilla.es/andalucia/alcaldes-rebelan-ascuas-sanchismo_0_2008781826.html",
-      "publishedAt": "2026-12-20T06:00:47Z"
-    },
-    {
-      "title": "El Málaga busca una reacción en Vallecas en el debut de Paco López",
-      "description": "El Málaga CF, en el debut de Paco López en el banquillo, busca su primer triunfo en LaLiga y recuperar la confianza de una plantilla hundida tras no haber podido",
-      "source": "Mundo Deportivo",
-      "url": "https://www.mundodeportivo.com/futbol/malaga/20261220/1004265016/malaga-busca-reaccion-vallecas-debut-paco-lopez.html",
-      "publishedAt": "2026-12-20T06:00:00Z"
-    },
-    {
-      "title": "Los 202 indultos de Pedro Sánchez, el mínimo en democracia: del procès a ‘las 6 de La Suiza’, mientras el de García Ortiz sigue en el aire",
-      "description": "La lista, menos de una cuarta parte de los 945 indultos de Rajoy, incluye desde exalcaldes condenados por malversación hasta jóvenes detenidos en protestas contra la ultraderecha",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/espana/2026/12/20/los-202-indultos-de-pedro-sanchez-el-minimo-en-democracia-del-proces-a-las-6-de-la-suiza-mientras-el-de-garcia-ortiz-sigue-en-el-aire/",
-      "publishedAt": "2026-12-20T06:00:00Z"
-    },
-    {
-      "title": "Datos clave: Repsol fija un dividendo de €0.56, inicia una recompra de hasta €950 millones y prevé un crecimiento superior al 6%",
-      "description": "Este es un resumen generado por IA. Puede contener imprecisiones. Considere verificar la información importante con la fuente.",
-      "source": "TradingView",
-      "url": "https://es.tradingview.com/news/tradingview:67ec607f935b3:0/",
-      "publishedAt": "2026-12-20T06:00:00Z"
-    },
-    {
-      "title": "Los creadores de Final Fantasy X revelaron cómo tomaron decisiones trascendentales hace 25 años",
-      "description": "Final Fantasy X cumplió 25 años y el productor Yoshinori Kitase relató qué decisiones técnicas y creativas definieron la identidad del juego.",
-      "source": "iXBT.games",
-      "url": "https://ixbt.games/es/news/2026/12/20/los-creadores-de-final-fantasy-x-revelaron-como-tomaron-decisiones-trascendentales-hace-25-anos.html",
-      "publishedAt": "2026-12-20T05:57:00Z"
-    },
-    {
-      "title": "'Gali' Llenque, imitadora de Dolores O'Riordan, se corona ganadora en la final de 'Yo soy' 2026 y se lleva S/20.000 de premio",
-      "description": "¡Es campeona de 'Yo soy'! 'Gali' Llenque conquistó al público y se coronó ganadora con su interpretación de Dolores O'Riordan, tras vencer a la imitadora de Flor Pucarina y al doble de Luis Miguel.",
-      "source": "La República",
-      "url": "https://larepublica.pe/espectaculos/2026/12/20/gali-llenque-imitadora-de-dolores-oriordan-se-corona-ganadora-en-la-final-de-yo-soy-2026-y-se-lleva-s20000-de-premio-834765",
-      "publishedAt": "2026-12-20T05:55:09Z"
-    },
-    {
-      "title": "Hallados indicios de las primeras lunas fuera del sistema solar en la nebulosa de Orión",
-      "description": "La posible existencia de tres satélites naturales alrededor de un planeta gigante en la nebulosa de Orión ofrece una oportunidad para estudiar el origen de las lunas",
-      "source": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/ciencia/20261220/11709404/hallados-indicios-primeras-lunas-fuera-sistema-solar-nebulosa-orion.html",
-      "publishedAt": "2026-12-20T05:53:53Z"
     }
   ]
 }
