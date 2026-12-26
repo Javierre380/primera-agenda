@@ -1,75 +1,75 @@
 {
-  "updatedAt": "26 dic 2026, 0:24",
+  "updatedAt": "26 dic 2026, 1:31",
   "articles": [
     {
-      "title": "Prueba Grand Theft Auto VI en GeForce RTX 3070 mostró la diferencia en la calidad de reflexión entre VODKA 0.9.2 y LMB 0.8.1",
-      "description": "Un jugador comparó Raw Reflections y FPS en Grand Theft Auto VI en GeForce RTX 3070 entre VODKA 0.9.2 y LMB 0.8.1 y encontré una solución a través de lmb.toml.",
-      "source": "GameGPU",
-      "url": "https://es.gamegpu.com/news/igry/test-grand-theft-auto-vi-na-geforce-rtx-3070-pokazal-raznitsu-v-kachestve-otrazhenij-mezhdu-vodka-0-9-2-i-lmb-0-8-1",
-      "publishedAt": "2026-12-25T11:20:13Z"
+      "title": "Motociclistas accidentados y una imagen para la eternidad de Chacabuco",
+      "description": "Noticias desde Chacabuco, las 24 horas.",
+      "source": "Chacabuquero",
+      "url": "https://www.chacabuquero.com.ar/2026/12/motociclistas-accidentados-y-una-imagen.html",
+      "publishedAt": "2026-12-25T12:31:00Z"
     },
     {
-      "title": "Hombre de 31 años muere apuñalado en riña durante Navidad en zona norte de Santiago",
-      "description": "Un hombre chileno de 31 años murió tras ser agredido con armas cortopunzantes en una riña ocurrida pasada la medianoche...",
+      "title": "Trump decidirá en dos semanas si ordena una operación militar contra Cuba",
+      "description": "El presidente estadounidense hizo la declaración en una entrevista con NBC News.",
+      "source": "El Nuevo Herald",
+      "url": "https://www.elnuevoherald.com/noticias/america-latina/cuba-es/article318722172.html",
+      "publishedAt": "2026-12-25T12:28:26Z"
+    },
+    {
+      "title": "Lali Espósito y Pedro Rosemblat celebraron la Nochebuena",
+      "description": "A dos meses de su casamiento, la cantante y el periodista celebraron Nochebuena en momento de alto perfil profesional y mediático. Las imágenes",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/teleshow/2026/12/25/la-navidad-a-pura-sonrisa-de-lali-esposito-y-pedro-rosemblat-el-mensaje-para-sus-seguidores/",
+      "publishedAt": "2026-12-25T12:26:00Z"
+    },
+    {
+      "title": "Loreto: Presuntos narcos toman por asalto puesto fronterizo, reducen a policías y roban 10 fusiles HK G3",
+      "description": "Hombres armados sorprendieron a 10 efectivos cuando realizaban videollamadas con sus familiares antes de la Nochebuena. Personal policial de la zona y del Ejército rastrean el lugar para ubicar a los asaltantes que estarían vinculados a mafias del narcotráfico brasileño.",
+      "source": "La República",
+      "url": "https://larepublica.pe/politica/2026/12/25/loreto-presuntos-narcos-toman-por-asalto-puesto-fronterizo-reducen-a-policias-y-roban-10-fusiles-hk-g3-policia-nacional-hnews-2368875",
+      "publishedAt": "2026-12-25T12:25:15Z"
+    },
+    {
+      "title": "Everton golpea a Colo Colo y arremete por el fichaje de Maxi Falcón",
+      "description": "Maxi Falcón es el nombre del momento en el mercado de pases de Chile. Ahora los viñamarinos iniciaron gestiones por su carta.",
+      "source": "RedGol",
+      "url": "https://redgol.cl/chile/everton-golpea-a-colo-colo-y-negocia-el-mercado-de-fichaje-de-maxi-falcon",
+      "publishedAt": "2026-12-25T12:24:57Z"
+    },
+    {
+      "title": "El Papa pide un despertar de la conciencia para actuar con humanidad",
+      "description": "En la bendición Urbi et Orbi el Papa pide un despertar de la conciencia para actuar con humanidad",
+      "source": "Omnes",
+      "url": "https://www.omnesmag.com/actualidad/llamada-del-papa-despertar-conciencias-para-actuar-frente-violencia/",
+      "publishedAt": "2026-12-25T12:24:25Z"
+    },
+    {
+      "title": "Cuál es la impactante herencia que dejó Clint Eastwood, la leyenda de Hollywood",
+      "description": "El actor y director fue uno de los grandes realizadores de la historia del cine.",
+      "source": "TN",
+      "url": "https://tn.com.ar/show/hollywood/2026/12/25/cual-es-la-herencia-que-dejo-clint-eastwood-la-leyenda-de-hollywood-que-murio-a-los-96-anos/",
+      "publishedAt": "2026-12-25T12:21:27Z"
+    },
+    {
+      "title": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
+      "description": "Después de las declaraciones de Donald Trump acerca de la posibilidad de una intervención militar en Cuba, China afirmó este...",
       "source": "BioBioChile",
-      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/hombre-de-31-anos-muere-apunalado-en-rina-durante-navidad-en-zona-norte-de-santiago.shtml",
-      "publishedAt": "2026-12-25T11:20:00Z"
+      "url": "https://www.biobiochile.cl/noticias/internacional/radio-france-internationale/2026/12/25/china-defiende-cuba-frente-a-donald-trump-mientras-trinidad-y-tobago-rompe-relaciones-con-la-isla.shtml",
+      "publishedAt": "2026-12-25T12:21:18Z"
     },
     {
-      "title": "Finlandia dice que el objeto derribado el miércoles era \"muy probablemente\" un misil ruso",
-      "description": "Berlín, 25 dic (EFE).- El Gobierno finlandés anunció este viernes que el objeto que penetró el miércoles en el espacio aéreo del país nórdico procedente de Rusia, que fue derribado y que fue tomado inicialmente por un dron, era \"muy probablemente\" un misil de crucero ruso Kh-101 con una ojiva explosiva.",
-      "source": "SWI swissinfo.ch",
-      "url": "https://www.swissinfo.ch/spa/finlandia-dice-que-el-objeto-derribado-el-mi%C3%A9rcoles-era-%22muy-probablemente%22-un-misil-ruso/92596284",
-      "publishedAt": "2026-12-25T11:19:22Z"
+      "title": "El dictador Miguel Díaz-Canel reforzó la defensa militar durante la Nochebuena en La Habana",
+      "description": "El mandatario asistió uniformado a una instalación del barrio capitalino de Vedado el 24 de diciembre y pidió conservar operativas las estructuras estatales durante los feriados de fin de año, según canales oficiales",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/cuba/2026/12/25/el-dictador-miguel-diaz-canel-reforzo-la-defensa-militar-durante-la-nochebuena-en-la-habana/",
+      "publishedAt": "2026-12-25T12:19:00Z"
     },
     {
-      "title": "Expertos de India y Perú estudian políticas justas en comercio",
-      "description": "Nueva Delhi, 25 dic (Prensa Latina) Expertos de India y Perú dialogaron sobre la necesidad hoy de integrar los valores constitucionales de igualdad y justicia social en la formulación de políticas de comercio internacional.",
-      "source": "Prensa Latina",
-      "url": "https://www.prensa-latina.cu/2026/12/25/expertos-de-india-y-peru-estudian-politicas-justas-en-comercio/",
-      "publishedAt": "2026-12-25T11:19:15Z"
-    },
-    {
-      "title": "Lima recibió la Navidad con una intensa garúa: fenómeno afectó distintos distritos desde la madrugada",
-      "description": "Las precipitaciones se registran principalmente en Lima Centro, Este y Sur desde las 4:00 a.m. de este 25 de diciembre, informó el Senamhi.",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/actualidad/lima-recibio-la-navidad-con-una-intensa-garua-fenomeno-afecto-distintos-distritos-desde-la-madrugada-noticia-1724334",
-      "publishedAt": "2026-12-25T11:15:46Z"
-    },
-    {
-      "title": "OMS pide \"encarecidamente\" que los países compartan datos genómicos del coronavirus MERS, de muestras humanas y animales",
-      "description": "La Organización Mundial de la Salud (OMS) ha pedido 'encarecidamente' que los países compartan oportunamente 'los datos genómicos del coronavirus del síndrome respiratorio de Oriente Medi ...",
-      "source": "Diario Estrategia",
-      "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6145385/oms-pide-encarecidamente-paises-compartan-datos-genomicos-coronavirus-mers-muestras-humanas-animales",
-      "publishedAt": "2026-12-25T11:07:33Z"
-    },
-    {
-      "title": "Plazo fijo: cuánto rinden $3 millones a 30 días, banco por banco",
-      "description": "Cuánto se gana con $3 millones en un plazo fijo a 30 días: las tasas de los diez bancos principales según el BCRA y los intereses de cada entidad",
-      "source": "MDZ Online",
-      "url": "https://www.mdzol.com/economia/2026/12/25/plazo-fijo-cuanto-rinden-3-millones-a-30-dias-banco-por-banco-2004547.html",
-      "publishedAt": "2026-12-25T11:06:00Z"
-    },
-    {
-      "title": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
-      "description": "La lista de intrusiones informáticas en las últimas semanas ha afectado a Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y Booking, entre otras",
-      "source": "EL PAÍS",
-      "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-      "publishedAt": "2026-12-25T11:05:43Z"
-    },
-    {
-      "title": "Por qué Tom Cruise regala cada Navidad el mismo pastel de coco que medio Hollywood espera con ansias",
-      "description": "Cada vez que se acerca diciembre, Glen Powell comienza a recibir mensajes de sus amigos. Todos quieren saber si ya...",
-      "source": "BioBioChile",
-      "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/celebridades/2026/12/25/por-que-tom-cruise-regala-cada-navidad-el-mismo-pastel-de-cono-que-medio-hollywood-espera-con-ansias.shtml",
-      "publishedAt": "2026-12-25T11:05:23Z"
-    },
-    {
-      "title": "Sanidad pide extremar las precauciones ante la presencia de calima en Canarias: \"El polvo en suspensión reseca las vías respiratorias\"",
-      "description": "Entre las recomendaciones se aconseja evitar la exposición prolongada al aire exterior, mantener las ventanas cerradas y no realizar esfuerzos físicos al aire libre",
-      "source": "Canarias7",
-      "url": "https://www.canarias7.es/sociedad/salud/sanidad-pide-extremar-precauciones-ante-presencia-calima-20261225110240-nt.html",
-      "publishedAt": "2026-12-25T11:05:13Z"
+      "title": "“No te mueres de amor”: Carla Giraldo se sinceró sobre su separación y habló sobre difícil etapa que atravesó",
+      "description": "La presentadora reconoció que poner fin a su relación con el padre de sus hijos no fue un proceso nada fácil.",
+      "source": "Revista Semana",
+      "url": "https://www.semana.com/gente/articulo/no-te-mueres-de-amor-carla-giraldo-se-sincero-sobre-su-separacion-y-hablo-sobre-dificil-etapa-que-atraveso/202629/",
+      "publishedAt": "2026-12-25T12:18:06Z"
     }
   ]
 }
