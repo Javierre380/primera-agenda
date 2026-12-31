@@ -1,6 +1,13 @@
 {
-  "updatedAt": "30 dic 2026, 21:59",
+  "updatedAt": "31 dic 2026, 1:15",
   "articles": [
+    {
+      "title": "Conmoción en Brasil: el arquero del Santos está desaparecido tras un fatal accidente que involucró a dos lanchas",
+      "description": "Se desconoce el paradero de Diógenes Vinícius da Silva, de 25 años, tras el siniestro en la Praia dos Ossos",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/30/conmocion-en-brasil-el-arquero-del-santos-esta-desaparecido-tras-un-fatal-accidente-que-involucro-a-dos-lanchas/",
+      "publishedAt": "2026-12-30T11:12:27Z"
+    },
     {
       "title": "BepiColombo completa la separación de sus dos…",
       "description": "La misión conjunta BepiColombo, de la Agencia Espacial Europea (ESA) y la Agencia Japonesa de Exploración Aeroespacial (JAXA), ya tiene sus dos naves separadas en órbita de Mercurio, lo que la convierte en la primera…",
@@ -63,13 +70,6 @@
       "source": "Magallanes BBC",
       "url": "https://magallanesbbc.com.ve/noticias/magallanes-cayo-ante-tiburones-y-finalizo-su-temporada",
       "publishedAt": "2026-12-30T02:27:56Z"
-    },
-    {
-      "title": "¡Alerta en el norte! Río Piura alcanza nivel de peligro extremo y piden a población alejarse de las riberas",
-      "description": "El COER Piura informó que la situación coloca en alto riesgo de desborde e inundación las zonas bajas y ribereñas de diversos distritos y exhortó a las autoridades activar de inmediato las acciones de evacuación.",
-      "source": "La República",
-      "url": "https://larepublica.pe/sociedad/2026/12/29/alerta-en-el-norte-rio-piura-alcanza-nivel-de-peligro-extremo-y-piden-a-poblacion-alejarse-de-las-riberas-2808766",
-      "publishedAt": "2026-12-30T02:27:29Z"
     }
   ]
 }
